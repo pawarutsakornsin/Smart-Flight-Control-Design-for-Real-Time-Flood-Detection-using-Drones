@@ -1,0 +1,33 @@
+# ============================================================
+# GENERATED MISSION FILE
+# ============================================================
+#
+# Generated from home position:
+#   Latitude:  47.3977509
+#   Longitude: 8.5456073
+#   Altitude:  488.1m MSL
+#
+# Mission: 100m x 100m square pattern
+#
+# Format: latitude longitude altitude_msl
+#
+# ============================================================
+
+# Waypoint 0: Takeoff to 10m
+47.3977509 8.5456073 498.1
+
+# Waypoint 1: Fly north 100m at 50m
+47.3986502 8.5456073 538.1
+
+# Waypoint 2: Fly east 100m at 50m
+47.3986502 8.5469359 538.1
+
+# Waypoint 3: Fly south 100m
+47.3977509 8.5469359 538.1
+
+# Waypoint 4: Return home at 50m
+47.3977509 8.5456073 538.1
+
+# Waypoint 5: Descend for landing
+47.3977509 8.5456073 490.1
+
